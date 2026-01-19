@@ -1,0 +1,24 @@
+
+.counter {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.counter p {
+    font-size: 24px;
+    font-weight: bold;
+}
+.btn {
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.btn-kurang {
+    background-color: crimson;
+    color: white;
+}
+.btn-tambah {
+    background-color: seagreen;
+    color: white;
+}
