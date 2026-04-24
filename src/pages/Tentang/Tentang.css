@@ -1,0 +1,183 @@
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #fcf9f5;
+  font-family: 'Inter', sans-serif;
+}
+
+.public-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 4rem;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.brand-icon {
+  font-size: 1.5rem;
+  background: #6f4e37;
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.brand-text {
+  font-size: 1.25rem;
+  color: #333;
+  font-weight: 700;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: #6f4e37;
+}
+
+.nav-links .login-btn {
+  background-color: #6f4e37;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.nav-links .login-btn:hover {
+  background-color: #5a3f2d;
+  color: white;
+}
+
+.tentang-container, .kontak-container {
+  flex: 1;
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.tentang-hero {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.tentang-hero h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.tentang-hero p {
+  font-size: 1.2rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.tentang-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.tentang-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.tentang-text h2 {
+  font-size: 2rem;
+  color: #6f4e37;
+  margin-bottom: 1rem;
+}
+
+.tentang-text p {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.tentang-text h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.tentang-text ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.tentang-text ul li {
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.public-footer {
+  background-color: #2c1e16;
+  color: white;
+  padding: 2rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.public-footer h3 {
+  margin: 0 0 0.5rem 0;
+  color: #d2b48c;
+}
+
+.public-footer p {
+  margin: 0;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.public-footer span {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .tentang-content {
+    flex-direction: column;
+  }
+  .public-nav {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+  .public-footer {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}

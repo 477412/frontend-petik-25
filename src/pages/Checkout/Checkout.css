@@ -1,0 +1,125 @@
+.checkout-page {
+  padding: 30px;
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0eae0 100%);
+  min-height: 100vh;
+  border-radius: 12px;
+}
+
+.checkout-page h3 {
+  font-size: 2rem;
+  color: #6f4e37;
+  margin-bottom: 20px;
+}
+
+.checkout-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.checkout-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.checkout-details {
+  flex: 1;
+}
+
+.checkout-details h2 {
+  color: #6f4e37;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.checkout-details p {
+  color: #8b6f47;
+  margin-bottom: 10px;
+}
+
+.checkout-form {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.checkout-form label {
+  display: block;
+  margin-bottom: 10px;
+  color: #6f4e37;
+}
+
+.checkout-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.checkout-form button {
+  background: linear-gradient(135deg, #8b6f47 0%, #5c4a33 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.checkout-summary {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-summary h4 {
+  color: #6f4e37;
+  margin-bottom: 10px;
+}
+
+.checkout-summary p {
+  color: #8b6f47;
+  margin-bottom: 10px;
+}
+
+.checkout-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.checkout-actions button {
+  background: linear-gradient(135deg, #8b6f47 0%, #5c4a33 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.checkout-actions button:first-child {
+  background: #ddd;
+  color: #6f4e37;
+}
+
+.back-button {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}

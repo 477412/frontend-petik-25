@@ -1,0 +1,112 @@
+.kategori-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.kategori-header h3 {
+  font-size: 1.5rem;
+  color: #6f4e37;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.produk-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.produk-table th,
+.produk-table td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.produk-table th {
+  background: #6f4e37;
+  color: white;
+}
+
+.produk-table tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.produk-table tr:hover {
+  background: #e9e9e9;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-approve {
+  background: #28a745;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-reject {
+  background: #dc3545;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-blue {
+  background: #007bff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #dc3545;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-page {
+  background: #6f4e37;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-page:disabled {
+  background: #ddd;
+  cursor: not-allowed;
+}
+
+.active-page {
+  background: #8b6f47;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}

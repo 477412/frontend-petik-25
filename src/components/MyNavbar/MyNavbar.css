@@ -1,0 +1,79 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #6f4e37; /* Warna cokelat untuk tema kopi */
+  border-radius: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  gap: 15px;
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo {
+  color: #3b82f6;
+}
+
+.navbar input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  width: 200px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logout {
+  padding: 6px 12px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu {
+  display: flex;
+  gap: 15px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white; /* Warna teks putih untuk kontras */
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: #ffd700; /* Warna kuning emas saat hover */
+}
+
+.logo-box {
+  width: 50px; /* Ukuran logo diperbesar */
+  height: 50px; /* Ukuran logo diperbesar */
+  background: #d2b48c; /* Warna cokelat muda */
+  color: #6f4e37; /* Warna cokelat tua */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 24px; /* Ukuran font ikon diperbesar */
+}
+
+.logo-text {
+  font-size: 24px; /* Ukuran font teks diperbesar */
+  font-weight: bold;
+  color: #ffd700; /* Warna kuning emas untuk kontras */
+}

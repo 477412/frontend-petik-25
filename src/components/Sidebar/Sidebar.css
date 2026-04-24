@@ -1,0 +1,78 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: #fdfaf6; /* Warna latar belakang cerah hangat */
+  padding: 25px 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.logo-box {
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #8b5a2b, #6f4e37);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(111, 78, 55, 0.3);
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 800;
+  color: #4a3324;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar ul li a {
+  display: flex;
+  align-items: center;
+  padding: 14px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #666;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar ul li a:hover {
+  background: #f5ece3;
+  color: #6f4e37;
+  transform: translateX(4px);
+}
+
+.sidebar ul li a.active {
+  background: #6f4e37;
+  color: white;
+  box-shadow: 0 4px 12px rgba(111, 78, 55, 0.25);
+}
+
+/* Sedikit animasi icon saat hover */
+.sidebar ul li a:hover span,
+.sidebar ul li a.active span {
+  transform: scale(1.1);
+}

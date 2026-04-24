@@ -1,0 +1,133 @@
+/* ===== REGISTER CONTAINER ===== */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6f4e37 0%, #3d2817 100%);
+  padding: 20px;
+}
+
+/* ===== REGISTER BOX ===== */
+.register-box {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 420px;
+}
+
+/* ===== REGISTER HEADER ===== */
+.register-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-header h1 {
+  font-size: 2rem;
+  color: #6f4e37;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.register-header p {
+  color: #8b6f47;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* ===== REGISTER FORM ===== */
+.register-form {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #6f4e37;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #e8dcc8;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #d4a574;
+  box-shadow: 0 0 10px rgba(212, 165, 116, 0.2);
+}
+
+.form-group input::placeholder {
+  color: #c9b4a0;
+}
+
+/* ===== REGISTER BUTTON ===== */
+.register-button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #8b6f47 0%, #5c4a33 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.register-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(111, 78, 55, 0.3);
+}
+
+.register-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== REGISTER FOOTER ===== */
+.register-footer {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #e8dcc8;
+}
+
+.register-footer p {
+  color: #8b6f47;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .register-box {
+    padding: 30px 20px;
+  }
+
+  .register-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .register-form,
+  .form-group {
+    margin-bottom: 15px;
+  }
+}
